@@ -44,6 +44,8 @@ Pressing `M-S-` selects the current top-level expression.
 
 Releasing `M-` at any point clears the selection.
 
+Character-by-character mouse-based selection is *disabled*.
+
 (This kind of behavior is called a "pseudo-mode" in the UI literature,
 because it _is_ a mode but it doesn't persist after the key is
 released, so there's no way a user can be unaware that it's on or
