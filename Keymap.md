@@ -24,4 +24,7 @@ combinations, separated by spaces. For example, to encode pressing
 `control` + `c` two times we would write `C-c C-c`, whereas `C-c A-a`
 would represent `control` + `c` followed by `Alt` + `a`.
 
-## Conventions
+An additional special case for mouse gestures:
+
+One would write `mouse-1` to indicate clicking with the first (on Macs, only) 
+mouse  button, which can also be combined with keys presses as above.
