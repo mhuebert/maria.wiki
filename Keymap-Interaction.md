@@ -28,3 +28,51 @@ An additional special case for mouse gestures:
 
 One would write `mouse-1` to indicate clicking with the first (on Macs, only) 
 mouse  button, which can also be combined with keys presses as above.
+
+## Conventions
+
+### Selection/execution
+
+`M-` selects the current expression and highlights it (not just the
+surrounding parens). While `M-` is held,
+- Tapping `M-1` further expands the selection to the next larger
+  expression, up to the top-level expression.
+- Tapping `M-2` retracts the selection to the next lesser
+  expression, down to the one initially highlighted.
+
+Pressing `M-S-` selects the current top-level expression.
+
+Releasing `M-` at any point clears the selection.
+
+(This kind of behavior is called a "pseudo-mode" in the UI literature,
+because it _is_ a mode but it doesn't persist after the key is
+released, so there's no way a user can be unaware that it's on or
+confused about how to turn it off.)
+
+It would be optimal if one could click-drag the current selection in a
+structure-preserving way.
+
+In addition to managing selection, the following keys should be bound
+to `M-`:
+
+|Key|Action|
+|-|-|
+|`M-enter`|execute currently selected expression|
+|`M-S-enter`|execute current top-level expression|
+|`M-x`|cut the selection|
+|`M-c`|copy the selection|
+|`M-v`|paste clipboard at cursor, ignoring current selection|
+|`M-S-v`|paste clipboard, _replacing_ current selection|
+
+### Movement
+
+Let me know if you need further clarification on any of these movement
+descriptions.
+
+|Key|Action|
+|-|-|
+|`A-left/right`| left/right one expression|
+|`A-up`| "backward-up-list", move backward up/out one level of parens|
+|`A-down`| "down-list", move forward/down one level of parens|
+|`A-C-up`| move up one "definition" (top-level expression)
+|`A-C-down`| move down one "definition" (top-level expression)
