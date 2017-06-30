@@ -73,7 +73,7 @@ descriptions.
 
 |Key|Action|
 |-|-|
-|`A-left/right`| left/right one expression|
+|`A-left/right`| left/right one atom/expression|
 |`A-up`| "backward-up-list", move backward up/out one level of parens|
 |`A-down`| "down-list", move forward/down one level of parens|
 |`A-C-up`| move up one "definition" (top-level expression)
