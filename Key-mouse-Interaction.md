@@ -74,7 +74,9 @@ descriptions.
 |Key|Action|
 |-|-|
 |`A-left/right`| left/right one atom/expression|
-|`A-up`| "backward-up-list", move backward up/out one level of parens|
-|`A-down`| "down-list", move forward/down one level of parens|
+|`A-up`| "backward-up-list", move backward up/out one level of parens, "out of"|
+|`A-down`| "down-list", move forward/down one level of parens, "into"|
 |`A-C-up`| move up one "definition" (top-level expression)
 |`A-C-down`| move down one "definition" (top-level expression)
+
+... more to come, it's dinner time here ...
