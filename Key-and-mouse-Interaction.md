@@ -61,8 +61,8 @@ to `M-`:
 |-|-|
 |`M-enter`|execute currently selected expression|
 |`M-S-enter`|execute current top-level expression|
-|`M-x`|cut the selection|
-|`M-c`|copy the selection|
+|`M-x`|cut selection|
+|`M-c`|copy selection|
 |`M-v`|paste clipboard at cursor, ignoring current selection|
 |`M-S-v`|paste clipboard, _replacing_ current selection|
 
