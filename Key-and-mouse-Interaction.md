@@ -79,4 +79,13 @@ descriptions.
 |`A-C-up`| move up one "definition" (top-level expression)
 |`A-C-down`| move down one "definition" (top-level expression)
 
-... more to come, it's dinner time here ...
+### Code manipulation
+
+|Key|Action|
+|-|-|
+|`M-(`| barf|
+|`M-)`| slurp|
+|`M-;`| uneval current form |
+|`M-A-;`| uneval (or comment) top-level form |
+
+... more to come ...
