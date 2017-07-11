@@ -1,3 +1,16 @@
+# To-Do's
+
+- [ ] document/def M-enter/M-S-enter
+- [ ] document/def default CodeMirror bindings (eg. M-up)
+- [ ] debug K (kill) (M- reports a binding for K (kill) but it does nothing, I suppose because C-k is bound to kill and the bindings have been somehow unified?)
+- [ ] Change binding for M-1/M-2 (Safari M-1/M-2 doesn't work, and I don't think we can fix it.)
+- [ ] Rename "X at point" to "X at current highlight"
+- [ ] Fix "comment line" function (behaves bizarrely in both Safari and Chrome -- just uncomments the first line of the buffer, no matter where I am)
+- [ ] would like to see uneval bound to M-;, uneval-toplevel-form (or comment-toplevel-form) bound to M-A-;
+- [ ] add barf (to match `slurp`)
+
+# Notes & Discussion 
+
 ## Notation
 
 Key combinations are written:
