@@ -1,11 +1,3 @@
-## Auth
-
-We need to figure out a way for users to identify themselves to the system so they can save things, publish things, and so on. This is trickier than it sounds because it's a coding environment, which means they might load an untrusted gist that tries to do something bad to them.
-
-## Load/save
-
-It would be great to have a save feature. This would save the user from cut/paste effort when sharing source code, as is currently required to share with gists.
-
 ## Interval/timer
 
 Once we have moved to a card-based display for per-expression "output", I think it would be interesting to add the `interval` function from cells. The implementation I have in mind is one where the expression thus wrapped would run repeatedly, each time updating the component view that it produces.
