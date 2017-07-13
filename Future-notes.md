@@ -1,7 +1,7 @@
 This page is to keep track of ideas and to-do's that should be revisited in the future, when the editor has evolved further.
 
 
-# Tree editor
+## Tree editor
 
 At some point we will likely move toward an editor which directly maps to a tree structure, rather than a flat file (but still (de)serializes to valid Clojure code). This will make many new improvements possible and/or easier.
 
