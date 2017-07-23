@@ -1,9 +1,9 @@
 ## Philosophy
 Maria provides a safe playground for experimentation. Therefore, errors of all sorts must be caught and translated into humane, beginner-friendly language. These errors should be worded gently and should suggest ways to solve the error.
 
-## Specific errors we could handle better
+## 😇 Specific errors we could handle better 😇
 
-Please feel free to add to this list!
+When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
 
 ### Accidentally using single quotes rather than double quotes
 expressions with single-quoted terms, like `(circle 'hello')` slip through `undeclared-var` detection and result in "invalid is too many arguments!"
