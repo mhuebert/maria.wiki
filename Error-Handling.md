@@ -1,6 +1,8 @@
 ## Philosophy
 Maria provides a safe playground for experimentation. Therefore, errors of all sorts must be caught and translated into humane, beginner-friendly language. These errors should be worded gently and should suggest ways to solve the error.
 
+Those interested in how Maria wraps errors should read *src/maria/messages.cljs* and related namespaces. 🤓 👍🏾
+
 ## 😇 Specific errors we could handle better 😇
 
 When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
