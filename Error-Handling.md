@@ -1,6 +1,5 @@
 ## Philosophy
-
-We intend to explain this in more detail, but the idea is that Maria provides a safe playground for experimentation. This implies that errors of all sorts must be caught and translated into humane, beginner-friendly language. These errors should be worded gently and should suggest ways to solve the error.
+Maria provides a safe playground for experimentation. Therefore, errors of all sorts must be caught and translated into humane, beginner-friendly language. These errors should be worded gently and should suggest ways to solve the error.
 
 ## Specific errors we could handle better
 
