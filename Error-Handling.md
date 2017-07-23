@@ -52,4 +52,4 @@ We misreport the cause of this. See https://github.com/yogthos/clojure-error-mes
 ### Destructuring errors
 `(defn destructure-fn [[a b] num] a)` then `(destructure-fn 3 [1 2])` causes "nth not supported on this type function Number() { [native code] }"
 
-We should catch the attempt to destructure and point to it as a possible cause when this error occurs.
+We should catch the attempt to destructure and point to it as a possible cause when this error occurs. See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/nth-not-supported-on-this-type.md
