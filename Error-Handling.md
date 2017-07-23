@@ -35,3 +35,16 @@ Error: Duplicate case test constant '1' on line 1  at line 1
 
 ### Undetected misuse of function as integer
 `(inc dec)` causes ""function cljs$core$dec(x){\nreturn (x - (1));\n}1""
+
+### Wrong order of args in HOF causes no response
+See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/dont-know-how-to-create-iseq-from.md
+
+`(map [1 2 3] inc)` causes console error 😿, no result 😿, and a broken environment. 💩!
+
+### We don't detect misuse of map literals
+`(:a "B")` causes "nil" output, even though we'd like to detect attempted use of key lookups on non-maps and suggest alternatives. See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/wrong-num-args-passed-to-keyword.md
+
+Similarly, `(:first-name "Bob", :last-name "Bobberton")` causes "(intermediate value).cljs$core$IFn$_invoke$arity$3 is not a function\n\nThe function `first-name` in the expression above needs a different number of arguments.""
+
+### Even number of forms in `let`
+We misreport the cause of this. See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/let-requires-even-number-forms.md
