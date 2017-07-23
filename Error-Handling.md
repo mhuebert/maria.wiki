@@ -1,0 +1,36 @@
+## Philosophy
+
+We intend to explain this in more detail, but the idea is that Maria provides a safe playground for experimentation. This implies that errors of all sorts must be caught and translated into humane, beginner-friendly language. These errors should be worded gently and should suggest ways to solve the error.
+
+## Specific errors we could handle better
+
+Please feel free to add to this list!
+
+### Accidentally using single quotes rather than double quotes
+expressions with single-quoted terms, like `(circle 'hello')` slip through `undeclared-var` detection and result in "invalid is too many arguments!"
+
+### Multiple overloads of a function with the same arity
+
+See https://github.com/yogthos/clojure-error-message-catalog/blob/master/cljs/duplicate-case-test-constant.md for an overview of the error.
+
+We currently catch and reword the initial error, but that is only one-third of the total error message. We still are getting an unwanted follow-up looking like:
+
+```clojure
+Duplicate case test constant '1' on line 1  at line 1 
+
+Error: Duplicate case test constant '1' on line 1  at line 1 
+    at new cljs$core$ExceptionInfo (http://localhost:3449/js/compiled/out-user-dev/cljs/core.js:35636:10)
+    at Function.cljs.core.ex_info.cljs$core$IFn$_invoke$arity$3 (http://localhost:3449/js/compiled/out-user-dev/cljs/core.js:35712:9)
+    at cljs$core$ex_info (http://localhost:3449/js/compiled/out-user-dev/cljs/core.js:35698:26)
+    at Function.cljs.analyzer.error.cljs$core$IFn$_invoke$arity$3 (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:1073:26)
+    at cljs$analyzer$error (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:1059:28)
+    at cljs$analyzer$macroexpand_1 (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:5291:27)
+    at Function.cljs.analyzer.analyze_seq.cljs$core$IFn$_invoke$arity$4 (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:5365:41)
+    at cljs$analyzer$analyze_seq (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:5337:34)
+    at cljs$analyzer$analyze_form (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:5508:34)
+    at cljs$analyzer$analyze_STAR_ (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:5549:38)
+{:type :overload-arity, :extra {:name twice}}
+```
+
+### Undetected misuse of function as integer
+`(inc dec)` causes ""function cljs$core$dec(x){\nreturn (x - (1));\n}1""
