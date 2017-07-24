@@ -29,11 +29,6 @@ See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/don
 
 Similarly, `(:first-name "Bob", :last-name "Bobberton")` causes "(intermediate value).cljs$core$IFn$_invoke$arity$3 is not a function\n\nThe function `first-name` in the expression above needs a different number of arguments.""
 
-### Even number of forms in `let`
-We misreport the cause of this. See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/let-requires-even-number-forms.md
-
-- M: looks like all "Could not compile" errors are currently interpreted as 'It looks like you're declaring a function' which is getting in the way. 
-
 ### Destructuring errors
 `(defn destructure-fn [[a b] num] a)` then `(destructure-fn 3 [1 2])` causes "nth not supported on this type function Number() { [native code] }"
 
@@ -68,3 +63,8 @@ Error: Duplicate case test constant '1' on line 1  at line 1
     at cljs$analyzer$analyze_STAR_ (http://localhost:3449/js/compiled/out-user-dev/cljs/analyzer.js:5549:38)
 {:type :overload-arity, :extra {:name twice}}
 ```
+
+### Even number of forms in `let`
+We misreport the cause of this. See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/let-requires-even-number-forms.md
+
+- M: looks like all "Could not compile" errors are currently interpreted as 'It looks like you're declaring a function' which is getting in the way. 
