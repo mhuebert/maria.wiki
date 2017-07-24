@@ -63,3 +63,6 @@ We misreport the cause of this. See https://github.com/yogthos/clojure-error-mes
 `(defn destructure-fn [[a b] num] a)` then `(destructure-fn 3 [1 2])` causes "nth not supported on this type function Number() { [native code] }"
 
 We should catch the attempt to destructure and point to it as a possible cause when this error occurs. See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/nth-not-supported-on-this-type.md
+
+- M: not sure if we can make sense of this without moving down the stack and showing the location in the destructuring form where the mismatch is occurring. In general, traversing the stack with source lookup and 
+ location underline would be a nice thing to have.
