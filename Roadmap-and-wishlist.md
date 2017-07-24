@@ -13,3 +13,6 @@ It would also be nice if each `interval`'d expression kept a counter from when i
 ## Card sharing
 
 A publishing mechanism not just for the source code of a buffer (i.e. similar to our current gists), but rather for the "card view" of a project, which is then like a micro-webapp.
+
+## Copy/paste of shapes
+It would be nice if selecting and copying a shape from the output pane copied the source code to produce it, &c.
