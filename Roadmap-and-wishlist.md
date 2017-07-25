@@ -16,3 +16,7 @@ A publishing mechanism not just for the source code of a buffer (i.e. similar to
 
 ## Copy/paste of shapes
 It would be nice if selecting and copying a shape (and similarly with other special output) from the output pane copied the source code to produce it.
+
+## Better docstrings
+
+An override of built-in docstrings with beginner-friendly examples would be nice. There have been some efforts in this direction (eg. https://github.com/ericnormand/ultra-docstrings).
