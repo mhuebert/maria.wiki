@@ -68,3 +68,12 @@ Error: Duplicate case test constant '1' on line 1  at line 1
 We misreport the cause of this. See https://github.com/yogthos/clojure-error-message-catalog/blob/master/clj/let-requires-even-number-forms.md
 
 - M: looks like all "Could not compile" errors are currently interpreted as 'It looks like you're declaring a function' which is getting in the way. 
+
+
+### "Index out of bounds"
+```clojure
+(def rainbow (map (fn [color] (colorize color (square 50)))
+                  (map (fn [x] (hsl x 100 50)) (range 0 250 25))))
+
+(nth rainbow 20)
+```
