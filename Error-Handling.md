@@ -72,8 +72,5 @@ We misreport the cause of this. See https://github.com/yogthos/clojure-error-mes
 
 ### "Index out of bounds"
 ```clojure
-(def rainbow (map (fn [color] (colorize color (square 50)))
-                  (map (fn [x] (hsl x 100 50)) (range 0 250 25))))
-
-(nth rainbow 20)
+(nth '(1 2 3) 20)
 ```
