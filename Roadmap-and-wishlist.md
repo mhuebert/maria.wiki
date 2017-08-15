@@ -31,3 +31,14 @@ At some point we will likely move toward an editor which directly maps to a tree
 
 **better highlighting** (https://github.com/mhuebert/maria/issues/40#issuecomment-314022117):
 > determine the types of things in the code by interrogating the running VM rather than guessing from a lookup table.
+
+## Namespace Browser
+
+The dir command lists all of the defs of a namespace, but we should probably have a more helpful namespace browser which also includes referred names, eg. everything in ns-map.
+
+- The namespace browser could be a primary way for users to inspect the structure and state of an app
+- Namespaces can be (de)serialized from/to different datastores (eg. gists, zip archive, database), and be the basis for version control
+- Can port a bunch of stuff from here (not self-host friendly): https://github.com/franks42/cljs-info/blob/master/src/cljs_info/ns.clj
+- Shorter term idea: create a fn to detect a leading ns form in a file. When present, use the namespace's name for current title instead of the filename.
+
+
