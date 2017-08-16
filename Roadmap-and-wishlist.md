@@ -64,3 +64,7 @@ So, in summary:
 - [ ] Nicer overall design for errors/warnings
 - [ ] Friendly display/navigation of the error stack
 - [ ] Support specific form highlighting based on the particular error
+
+## Usage of Clojure.spec
+
+- enable clojure.spec/instrument for runtime arg validation etc.
