@@ -15,7 +15,7 @@
      - writing our own functions (so, `fn`)
      - naming our creations with `let`, `def`, and `defn`
      - that's it, really; all the rest should come separately
- 2. Second, present the learner with a choice of "modules" according to their interests. "Rules" for these follow-up modules are few, but in general they should focus on a problem to solve, an idea or dataset to explore, or a cool thing to build, **not** a language feature or function. That said, our goal with these "hook" tasks as follow-ups to the Quick Intro is to lead naturally to creating and inspecting basic data structures. All curriculum goals should be implicit and hidden from the user, but it would be reasonable to aim to introduce things like `first`, `rest`, `nth`, `rand-nth`, and so on.
+ 2. Second, present the learner with a choice of "modules" according to their interests. "Rules" for these follow-up modules are few, but in general they should focus on a problem to solve, an idea or dataset to explore, or a cool thing to build, **not** a language feature or function. That said, our goal with these "hook" tasks as follow-ups to the Quick Intro is to lead naturally to creating and inspecting basic data structures. Curriculum goals at this stage should follow naturally from the task and be implicit (that is, hidden from the user), but it would be reasonable to introduce things like `first`, `rest`, `nth`, `rand-nth`, `assoc`, and so on.
 
     Possibilities for these follow-up modules include:
     - drawing/playing with shapes, using Quil or native Maria shapes
