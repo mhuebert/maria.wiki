@@ -66,6 +66,13 @@ Language features should be disclosed progressively, as they arise through explo
 Syntactic sugar, optimal approaches, theoretical understanding, and shorthand are all to be avoided in favor of letting the student experience basic interaction with the computer. Use of syntactic sugar should be avoided as long as possible, since it is incidental complexity.
 
 
+## Curriculum Roadmap
+ - [ ] Once A) keyboard-based expand/contract selection and B) eldoc-style parameter hints hit maria.cloud, introduce these features in the quick intro.
+ - [ ] Polish quick intro (this is an "evergreen" task)
+ - [ ] Write follow-up modules (this is an "evergreen" task)
+
+
+
 ## Contributing
 One of our goals is to empower learners to explore topics of their choice, by letting them choose from a selection of "modules" after they finish the [Quick Intro](https://github.com/mhuebert/maria/blob/master/doc/quick_intro.cljs). If you'd like to contribute to Maria curriculum, we'd love for you to write up a literate-programming-style gist and share it with us. 
 
