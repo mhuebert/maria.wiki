@@ -26,20 +26,22 @@ Our goal with Maria is to provide an ideal code-editing and code-presentation in
    [Jerome Bruner](https://wikiwand.com/en/Jerome_Bruner)
    and [Seymour Papert](https://wikiwand.com/en/Seymour_Papert).
 
-**Icons vs Text**
 
+## Design topics & influences
 
-Nielsen group - https://www.nngroup.com/articles/icon-usability/ 
+### Icons vs Text
+
+**Nielsen group** - https://www.nngroup.com/articles/icon-usability/ 
 
 - universally understood icons are rare
 - users simply don't click icons that they don't understand
 - icons need a text label
 
-Orbitz - https://www.uie.com/brainsparks/2006/02/20/orbitz-cant-get-a-date/
+**Orbitz** - https://www.uie.com/brainsparks/2006/02/20/orbitz-cant-get-a-date/
 
 - users learn the _location_ of buttons more readily than their content (this explains why I find the [default ProseMirror menus](http://prosemirror.net/examples/basic/) problematic: buttons appear and disappear based on context, instead of remaining visible, but fading out, so you can't rely on position)
 
-Bruce Tognazzini, Apple UI, talking about balancing the tensions of friendly vs utilitarian (http://www.asktog.com/columns/044top10docksucks.html):
+**Bruce Tognazzini,** Apple, talking about balancing the tensions of friendly vs utilitarian (http://www.asktog.com/columns/044top10docksucks.html):
 
 > Contrary to my previously-held position, I no longer believe Apple should get rid of the Dock. It's just too pretty there in the store, and it does help set Mac apart from the more utilitarian appearance of Windows... You want that in sales. You want a visibly-apparent manifestation of the personality of the underlying technology...
 >
