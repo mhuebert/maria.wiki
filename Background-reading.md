@@ -29,6 +29,16 @@ Our goal with Maria is to provide an ideal code-editing and code-presentation in
 
 ## Design topics & influences
 
+### Interfaces in general
+
+[The Humane Interface](https://en.wikipedia.org/wiki/The_Humane_Interface) by Jef Raskin is a fine read that concentrates on tools that fade into the background and become an intuitive part of the user. His work on the [Canon Cat]() and, later, [Archy](https://en.wikipedia.org/wiki/Archy) is full of good stuff. The TL;DR is:
+
+- avoid modes
+- rely on the keyboard as much as possible
+- navigate with incremental search/something like "ace jump mode" in emacs
+
+Emacs embodies many of the design ideas discussed in Raskin's work, but -- sadly -- has an implementation that is overly tied to the technical limitations of CRTs.
+
 ### Icons vs Text
 
 **Nielsen group** - https://www.nngroup.com/articles/icon-usability/ 
