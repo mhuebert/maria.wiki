@@ -21,7 +21,7 @@
     - drawing/playing with shapes, using Quil or native Maria shapes
     - introduction to basics of computer science (recursion, higher order functions)
     - webdev (this may be complicated by the fact that Maria is a self-enclosed tool, so building a web app may not be within scope. Instead, perhaps it would be possible to make a remote API call?)
-    - an exploration of Clojure features, e.g. laziness, infinite sequences, data types (this is the closest analogue to the existing ClojureBridge curriculum)
+    - an exploration of Clojure features, e.g. laziness, infinite sequences, data types (this is the closest analogue to the existing ClojureBridge curriculum) (see [this Clojure introduction](https://yogthos.github.io/ClojureDistilled.html) touching on these topics--could be useful starting point)
     - a wander through mathematics or statistics (Fibonnacci, Shannon's entropy, Markov chains)
     - word or programming puzzles (see, for example, [ClojureBridge's Caesar cypher exercise](https://clojurebridge.github.io/community-docs/docs/exercises/caesar-cipher/))
     - "Brain tripping" (Matt's Markov impersonator)
