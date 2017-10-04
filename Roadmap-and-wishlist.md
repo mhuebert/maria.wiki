@@ -68,3 +68,15 @@ So, in summary:
 ## Usage of Clojure.spec
 
 - enable clojure.spec/instrument for runtime arg validation etc.
+
+## Gradated exposure to language features via "language levels"
+
+One possibility we would like to explore is the idea of modifying what aspects of Clojure functionality are exposed at different levels. This is of course inspired by How to Design Programs' [Teaching Languages](https://docs.racket-lang.org/drracket/htdp-langs.html) from the Racket branch of our lispy family tree. 
+
+We're still brainstorming what differences a beginner version of Clojure would have from normal Clojure. Some ideas--and they are ideas only!--include:
+
+ - coercing `map` into `mapv` (and so on for similar functions that return lazy lists, e.g. `filter`(`v`)), so that the syntax overload of parentheses for function calls and lists doesn't have to be introduced concurrently with HOFs
+ - if clojure.core someday provides it, extended spec validation
+ - differentiating error messages for different levels (this requires A LOT MORE work on our error messages, which we already would love to pour work into, and would appreciate help)
+ - if it seems necessary, some wrapping around number types? Unclear if this is necessary
+ - ??? we need to find out what trips beginners up -- share your experience or ideas! We know there are some common [Clojure gotchas](https://lambdaisland.com/blog/02-10-2017-clojure-gotchas-associative-contains), but it's not always clear how to patch them up.
