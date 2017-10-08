@@ -71,9 +71,22 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
 
 
 ## Curriculum Roadmap
- - [ ] Once A) keyboard-based expand/contract selection and B) eldoc-style parameter hints hit maria.cloud, introduce these features in the quick intro.
- - [ ] Polish quick intro based on the experiences of Clojure beginners (this is an "evergreen" task)
- - [ ] Write follow-up modules (this is an "evergreen" task)
+ - [ ] introduce keyboard-based expand/contract selection in intro
+ - [ ] introduce slurp/un-slurp in the intro
+ - [ ] polish writing in existing follow-up modules, especially Data Flow
+ - [ ] split Learn Clojure with Shapes in twain: one version continues mostly as-is for learners working through it on their own (such as those coming to the site remotely), and a separate fork intended to cover similar curriculum with the assumption of a Clojure-knowledgeable coach present (such as it is used for ClojureBridge Berlin)
+ - [ ] incorporate what we learned using maria.cloud at ClojureBridge Berlin 2017
+    - [ ] maybe reconsider the puppy emoji? one learner expected that to be the result of evaluating "puppy"
+    - [ ] look for a way for Firefox not to mark 90% of words as misspelled
+    - [ ] replace diagrams for `fn` and `if` with images or gifs; they are great but just didn't work
+    - [ ] look for a way for our emojis not to look like black-and-white garbage on Windows
+    - [ ] fix skipping-around in cells-based confetti example in Gallery
+    - [ ] nix "parameter" in `rectangle` docstring
+    - [ ] mention `square` in `rectangle` docstring
+    - [ ] revise "pyramid" section; it caused widespread confusion
+    - [ ] revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"
+    - [ ] fix `scale` docs; they say it rotates the shape?!
+    - [ ] **IMPORTANT** implement and introduce an animation template akin to Quil sketches, so that learners can immediately make use of something akin to `frame-count`. Include an example using sine curves.
 
 
 ## Differences from Orthodox Clojure ##
