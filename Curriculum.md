@@ -61,22 +61,17 @@ The best way to learn a tool’s usefulness is to do the task without the tool. 
 >"The practice of programming is a powerful way to develop a deeper understanding of any subject. Indeed, by the act of debugging we learn about our misconceptions, and by reflecting on our bugs and their resolutions we learn ways to learn more effectively."
 – Functional Differential Geometry by Gerald Jay Sussman, Jack Wisdom, Will Farr, page xiii of the preface, concept attributed to Seymour Papert and Marvin Minsky
 
-Language features should be disclosed progressively, as they arise through exploration or in the necessity of introduction of a task.
+Language features should be disclosed progressively, as they arise through exploration or in the necessity of introduction of a task. 
 
-Syntactic sugar, optimal approaches, theoretical understanding, and shorthand are all to be avoided in favor of letting the student experience basic interaction with the computer. Use of syntactic sugar should be avoided as long as possible, since it is incidental complexity.
+Syntactic sugar, optimal approaches, theoretical understanding, and shorthand are all to be avoided in favor of letting the student experience basic interaction with the computer. Use of syntactic sugar should be avoided as long as possible, since it is incidental complexity. 
+
+Our audience includes true beginners, meaning folks who haven't worked in other programming languages. This means they probably have a limited vocabulary of functions and tech jargon. Therefore we introduce new concepts and functions **only if absolutely necessary** for the specific teaching goal of the moment. We explicitly teach fewer things, with minimal (preferably zero) theory. 
 
 
 ## Curriculum Roadmap
  - [ ] Once A) keyboard-based expand/contract selection and B) eldoc-style parameter hints hit maria.cloud, introduce these features in the quick intro.
- - [ ] Polish quick intro (this is an "evergreen" task)
+ - [ ] Polish quick intro based on the experiences of Clojure beginners (this is an "evergreen" task)
  - [ ] Write follow-up modules (this is an "evergreen" task)
-
-
-
-## Contributing
-One of our goals is to empower learners to explore topics of their choice, by letting them choose from a selection of "modules" after they finish the [Quick Intro](https://github.com/mhuebert/maria/blob/master/doc/quick_intro.cljs). If you'd like to contribute to Maria curriculum, we'd love for you to write up a literate-programming-style gist and share it with us. 
-
-We have a list of topics under step 2 of the Curriculum Overview above, but please feel to invent your own topic. Remember that someone who is truly new and has only been through the Quick Intro will have a limited vocabulary of functions and tech jargon. Make sure you introduce new concepts and functions **only if absolutely necessary**, only if they further your teaching goals, and make sure you do so clearly and in simple but not patronising language.
 
 
 ## Differences from Orthodox Clojure ##
