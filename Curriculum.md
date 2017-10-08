@@ -32,9 +32,7 @@
 
 ## Primary inspiration ##
 
-These are highly recommended reading to understand where our approach comes from.
-
- - [An Introduction to Racket with Pictures](http://docs.racket-lang.org/quick/), for how fast the on-ramp is, and for the simple LEGO-like fun of learning language features (e.g. define, functions as first-class objects) through simple pictures
+[Quick: An Introduction to Racket with Pictures](http://docs.racket-lang.org/quick/) is highly recommended reading to understand where our approach comes from. Note its fast on-ramp and simple LEGO-like way of learning techniques like `define`, functions as first-class objects through pictures and simple tasks rather than theoretical explanations.
 
 ## Secondary resources ##
 
