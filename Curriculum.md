@@ -4,7 +4,7 @@
 
 ## Curriculum overview ##
 
- 1. First we briefly introduce the coding environment and programming. This introduction is essentially a blatant loving rewrite of [Quick: An Introduction to Racket with Pictures](http://docs.racket-lang.org/quick/). The goal is to walk the learner through the basics of working in Maria using an *absolute minimum* of syntax and programming concepts.
+ 1. First we briefly introduce programming and the coding environment in [Learn Clojure with Shapes](https://maria.cloud/intro). This introduction is essentially a blatant loving rewrite of [Quick: An Introduction to Racket with Pictures](http://docs.racket-lang.org/quick/). The goal is to walk the learner through the basics of working in Maria using an *absolute minimum* of syntax and programming concepts.
 
     We would like this introduction to be short. Our hope is that with coaching, someone familiar with computers but who has never programmed (or used a command shell, or learned advanced maths, etc.) could be expected to complete this introduction in an hour.
 
@@ -15,7 +15,7 @@
      - writing our own functions (so, `fn`)
      - naming our creations with `let`, `def`, and `defn`
      - that's it, really; all the rest should come separately
- 2. Second, present the learner with a choice of "modules" according to their interests. "Rules" for these follow-up modules are few, but in general they should focus on a problem to solve, an idea or dataset to explore, or a cool thing to build, **not** a language feature or function. That said, our goal with these "hook" tasks as follow-ups to the Quick Intro is to lead naturally to creating and inspecting basic data structures. Curriculum goals at this stage should follow naturally from the task and be implicit (that is, hidden from the user), but it would be reasonable to introduce things like `first`, `rest`, `nth`, `rand-nth`, sets, maps, threading, and so on. In some instances it would be appropriate to explore namespaces, for instance, when the need arises to use `clojure.string`. In other instances one might make the decision to hide namespacing, and `refer` those functions under the hood.
+ 2. Second, present the learner with a choice of "modules" according to their interests. This includes [Welcome to Cells](https://maria.cloud/cells), [Shannon's Entropy](https://maria.cloud/shannons-entropy), and other topics still being written. "Rules" for these follow-up modules are few, but in general they should focus on a problem to solve, an idea or dataset to explore, or a cool thing to build, **not** a language feature or function. That said, our goal with these "hook" tasks as follow-ups to Learn Clojure with Shapes is to lead naturally to basic programming tasks like working with data structures. Curriculum goals at this stage should follow naturally from the task and be implicit (that is, hidden from the user), but it would be reasonable to introduce things like `first`, `rest`, `nth`, `rand-nth`, sets, maps, threading, and so on. In some instances it would be appropriate to explore namespaces, for instance, when the need arises to use `clojure.string`. In other instances one might make the decision to hide namespacing, and `refer` those functions under the hood.
 
     Possibilities for these follow-up modules include:
     - drawing/playing with shapes, using Quil or native Maria shapes
@@ -28,6 +28,7 @@
     - REPL as an external brain pack for thinking during research (maybe dive into e.g. [lead-crime hypothesis](https://hapgood.us/2017/02/18/the-lead-hypothesis-and-a-gripe-about-mobile/))
     - installing an environment for more standard project work, e.g. JVM/leiningen/editor of choice/git akin to the [ClojureBridge installfest](https://github.com/clojurebridge-berlin/curriculum/blob/gh-pages/outline/setup.md) followed by [an initially trivial first project](https://github.com/ClojureBridge/global-growth/blob/master/curriculum/first-program.md) touching on dependencies
     - **your idea goes here - please contribute!**
+ 3. Finally, and in a non-linear relationship to the two preceding items, provide examples for learners to see what is possible and to copy and modify. The motivating idea here is that we teach in two ways: by explicit communication of concepts and by example. This is the purpose of the [Gallery](https://www.maria.cloud/gallery?eval=true): instead of explicitly teaching, just show them possibilities that they don't necessarily understand, it's also important to *not* explicitly teach. Teaching is where topics are introduced piecemeal, with minimal but complete explanations and walkthroughs of progressively complex examples. The gallery is for exploration that includes none of those things. We believe oscillating between these two poles of teaching approach is vital.
 
 
 ## Primary inspiration ##
