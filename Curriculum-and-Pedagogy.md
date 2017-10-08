@@ -1,4 +1,4 @@
-# Pedagogy for *Maria* #
+# Curriculum and Pedagogy for *Maria* #
 
 >*Needless help is an actual hindrance to the development of natural forces.* –Maria Montessori
 
