@@ -80,7 +80,7 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] look for a way for Firefox not to mark 90% of words as misspelled
     - [ ] replace diagrams for `fn` and `if` with images or gifs; they are great but just didn't work
     - [ ] look for a way for our emojis not to look like black-and-white garbage on Windows
-    - [ ] fix skipping-around in cells-based confetti example in Gallery
+    - [x] fix skipping-around in cells-based confetti example in Gallery
     - [ ] nix "parameter" in `rectangle` docstring
     - [ ] mention `square` in `rectangle` docstring
     - [ ] revise "pyramid" section; it caused widespread confusion
