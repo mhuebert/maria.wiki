@@ -87,6 +87,16 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"
     - [ ] fix `scale` docs; they say it rotates the shape?!
     - [ ] **IMPORTANT** implement and introduce an animation template akin to Quil sketches, so that learners can immediately make use of something akin to `frame-count`. Include an example using sine curves.
+    - [ ] Structure editing is non-obvious, we need to tell them about balanced parentheses and they naturally need slurp very early. Explain highlights and scope for evaluation, and what the parens are doing in terms of containment of sub-expressions.
+    - [ ] Not clear which part of (circle 50) is the “arguments”, maybe a diagram naming the parts of an expression they will evaluate?
+    - [ ] We need to explain doc better, and repeat it more. They learn so many things that by the time they need to use `doc` they’ve forgotten seeing it earlier.
+    - [ ] Maybe need to define code block vs text (“prose”) block? Two learners still didn’t know what those terms meant after doing half the intro.
+    - [ ] Editor QuickStart seems to help. An editor game might be helpful? Also, maybe an evaluation game? (both would be freestanding).
+    - [ ] “What’s the difference between which-key and the command palette?” <- maybe need to make this a little more clear, another good opportunity for a gif.
+    - [ ] “The function explanation feels very theoretical, maybe an example after each paragraph?”
+    - [ ] Remove all need for scrolling. One student copied all the examples to a sticky (electronic) so she wouldn’t have to scroll back.
+    - [ ] Diagram for x/y coordinate system so they understand how position works.
+    - [ ] More explicit about docstring section.
 
 
 ## Differences from Orthodox Clojure ##
