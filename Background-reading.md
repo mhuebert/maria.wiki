@@ -1,4 +1,4 @@
-Our goal with Maria is to provide an ideal code-editing and code-presentation interface. To do this, we are pulling from prior research. This includes both TODO
+Our goal with Maria is to provide an ideal code-editing and code-presentation interface. To do this, we are pulling from prior research.
 
 **Learning programming by drawing shapes**
 
