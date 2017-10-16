@@ -97,6 +97,7 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] Remove all need for scrolling. One student copied all the examples to a sticky (electronic) so she wouldn’t have to scroll back.
     - [ ] Diagram for x/y coordinate system so they understand how position works.
     - [ ] More explicit about docstring section.
+    - [ ] rumor mill says the jump to `map` was a bit sudden (perhaps just inherently challenging)
 
 
 ## Differences from Orthodox Clojure ##
