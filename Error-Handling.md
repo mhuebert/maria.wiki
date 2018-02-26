@@ -7,6 +7,16 @@ Those interested in how Maria wraps errors should read *src/maria/messages.cljs*
 
 When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
 
+### More explanation of wrongly typed argument
+```clojurescript
+(circle "puppy")
+
+radius must be a number!
+```
+Ideally we'd say more here, and use syntax highlighting. Maybe something like 
+
+>Argument `radius` has to be a number. The function `circle` can't use `"puppy"` because it is a string.
+
 ### Accidentally using single quotes rather than double quotes
 expressions with single-quoted terms, like `(circle 'hello')` slip through `undeclared-var` detection and result in "invalid is too many arguments!"
 
