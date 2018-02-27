@@ -81,7 +81,8 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] replace diagrams for `fn` and `if` with images or gifs; they are great but just didn't work
     - [ ] look for a way for our emojis not to look like black-and-white garbage on Windows
     - [x] fix skipping-around in cells-based confetti example in Gallery
-    - [ ] nix "parameter" in `rectangle` docstring
+    - [x] nix "parameter" in `rectangle` docstring
+    - [ ] provide cheatsheet for drawing fns 
     - [ ] mention `square` in `rectangle` docstring
     - [ ] revise "pyramid" section; it caused widespread confusion
     - [ ] revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"
