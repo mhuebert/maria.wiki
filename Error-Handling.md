@@ -7,6 +7,9 @@ Those interested in how Maria wraps errors should read *src/maria/messages.cljs*
 
 When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
 
+### **no response** on `(circle nil)`
+no error message--no warning--nothing in console? I'm feeling like I took crazy pills.
+
 ### "f is null"
 on 
 
