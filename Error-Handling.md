@@ -7,6 +7,13 @@ Those interested in how Maria wraps errors should read *src/maria/messages.cljs*
 
 When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
 
+### "illegal character" when naming something with emoji
+Trying to name a var using an emoji causes "illegal character":
+
+    (def keys🔑 ["🔑" "🎹" "🗝"])
+    > illegal character
+See #170 https://github.com/mhuebert/maria/issues/170
+
 ### More explanation of wrongly typed argument
 ```clojurescript
 (circle "puppy")
