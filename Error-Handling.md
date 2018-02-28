@@ -14,6 +14,8 @@ Trying to name a var using an emoji causes "illegal character":
     > illegal character
 See #170 https://github.com/mhuebert/maria/issues/170
 
+Should be fixed by c192db9
+
 ### More explanation of wrongly typed argument
 ```clojurescript
 (circle "puppy")
