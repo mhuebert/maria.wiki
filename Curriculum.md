@@ -83,7 +83,7 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [x] fix skipping-around in cells-based confetti example in Gallery
     - [x] nix "parameter" in `rectangle` docstring
     - [ ] provide cheatsheet for drawing fns 
-    - [ ] mention `square` in `rectangle` docstring
+    - [x] mention `square` in `rectangle` docstring
     - [ ] revise "pyramid" section; it caused widespread confusion
     - [ ] revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"
     - [x] fix `scale` docs; they say it rotates the shape?!
