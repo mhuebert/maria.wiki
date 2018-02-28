@@ -9,6 +9,7 @@ When it comes to the fight against opaque error messages, we are stronger togeth
 
 ### "f is null"
 on 
+
     (map nil [1 2 3])
 Need to investigate scenarios where this could occur naturally. Perhaps best "Expected a function but found `nil`"
 
