@@ -7,6 +7,11 @@ Those interested in how Maria wraps errors should read *src/maria/messages.cljs*
 
 When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
 
+### "f is null"
+on 
+    (map nil [1 2 3])
+Need to investigate scenarios where this could occur naturally. Perhaps best "Expected a function but found `nil`"
+
 ### "illegal character" when naming something with emoji
 Trying to name a var using an emoji causes "illegal character":
 
