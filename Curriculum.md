@@ -46,7 +46,7 @@
    [Jerome Bruner](https://wikiwand.com/en/Jerome_Bruner)
    and [Seymour Papert](https://wikiwand.com/en/Seymour_Papert).
  - [The Little Schemer, 4th Ed.](https://mitpress.mit.edu/books/little-schemer), for its minimal Socratic approach towards its single-minded goal of teaching recursion; for its emphasis on direct manipulation and forming one’s own mental computer; and for its considered omission of theory, explanation, and instruction
- - [presentation slides](http://www.daveliepmann.com/maria/demo.html) for our first unveiling of maria.cloud (press "s" to see (minimal) speaker notes explaining most slides)
+ - [slides](http://www.daveliepmann.com/maria/clojured-2018/clojured.html) of our ClojureD talk (video coming soon) introducing maria.cloud
  - Alan Kay, [A Personal Computer for Children of All Ages](http://www.vpri.org/pdf/hc_pers_comp_for_children.pdf)
  - [Bootstrap Introduction to Programming](http://www.bootstrapworld.org/materials/spring2016/tutorial/)
  - [SICP](https://mitpress.mit.edu/sicp/full-text/book/book-Z-H-10.html), especially the presentation of its [introductory lecture](https://www.youtube.com/watch?v=2Op3QLzMgSY) and its principled step-by-step syntax-ignorant progression from idea to idea
