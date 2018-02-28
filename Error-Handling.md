@@ -35,7 +35,7 @@ Ideally we'd say more here, and use syntax highlighting. Maybe something like
 
 >Argument `radius` has to be a number. The function `circle` can't use `"puppy"` because it is a string.
 
-This should be fixed at the source, in `circle`'s definition, where we use `assert-number`.
+This should be fixed at the source, in shapes' `circle` and `assert-number` definitions. If at all possible, throw more than a bare `js/Error`.
 
 ### Accidentally using single quotes rather than double quotes
 expressions with single-quoted terms, like `(circle 'hello')` slip through `undeclared-var` detection and result in "invalid is too many arguments!"
