@@ -76,7 +76,5 @@ One possibility we would like to explore is the idea of modifying what aspects o
 We're still brainstorming what differences a beginner version of Clojure would have from normal Clojure. Some ideas--and they are ideas only!--include:
 
  - coercing `map` into `mapv` (and so on for similar functions that return lazy lists, e.g. `filter`(`v`)), so that the syntax overload of parentheses for function calls and lists doesn't have to be introduced concurrently with HOFs
- - if clojure.core someday provides it, extended spec validation
- - differentiating error messages for different levels (this requires A LOT MORE work on our error messages, which we already would love to pour work into, and would appreciate help)
- - if it seems necessary, some wrapping around number types? Unclear if this is necessary
+ - provide friendly docstrings at Level 0, and remove them (unless the user explicitly asks for the friendly version) at later levels when they should be integrating with Orthodox Clojure Docstring terminology
  - ??? we need to find out what trips beginners up -- share your experience or ideas! We know there are some common [Clojure gotchas](https://lambdaisland.com/blog/02-10-2017-clojure-gotchas-associative-contains), but it's not always clear how to patch them up.
