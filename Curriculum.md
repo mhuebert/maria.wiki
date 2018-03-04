@@ -91,13 +91,13 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] Structure editing is non-obvious, we need to tell them about balanced parentheses and they naturally need slurp very early. Explain highlights and scope for evaluation, and what the parens are doing in terms of containment of sub-expressions.
     - [x] ~~Not clear which part of (circle 50) is the “arguments”, maybe a diagram naming the parts of an expression they will evaluate?~~
     - [x] ~~We need to explain `doc` better, and repeat it more. They learn so many things that by the time they need to use `doc` they’ve forgotten seeing it earlier.~~
-    - [ ] Maybe need to define code block vs text (“prose”) block? Two learners still didn’t know what those terms meant after doing half the intro.
+    - [x] ~~Maybe need to define code block vs text (“prose”) block? Two learners still didn’t know what those terms meant after doing half the intro.~~
     - [ ] Editor QuickStart seems to help. An editor game might be helpful? Also, maybe an evaluation game? (both would be freestanding).
     - [ ] “What’s the difference between which-key and the command palette?” <- maybe need to make this a little more clear, another good opportunity for a gif.
     - [x] ~~“The function explanation feels very theoretical, maybe an example after each paragraph?”~~
     - [ ] Remove all need for scrolling. One student copied all the examples to a sticky (electronic) so she wouldn’t have to scroll back.
     - [ ] Diagram for x/y coordinate system so they understand how position works.
-    - [x] More explicit about docstring section.
+    - [x] ~~More explicit about docstring section.~~
     - [x] ~~rumor mill says the jump to `map` was a bit sudden (perhaps just inherently challenging)~~
     - [x] ~~consider introducing functions before `map`~~
 
