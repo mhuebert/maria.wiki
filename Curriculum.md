@@ -99,7 +99,7 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] Diagram for x/y coordinate system so they understand how position works.
     - [x] More explicit about docstring section.
     - [x] ~~rumor mill says the jump to `map` was a bit sudden (perhaps just inherently challenging)~~
-    - [x] consider introducing functions before `map`
+    - [x] ~~consider introducing functions before `map`~~
 
 
 ## Differences from Orthodox Clojure ##
