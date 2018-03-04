@@ -76,20 +76,20 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
  - [ ] polish writing in existing follow-up modules, especially Data Flow
  - [ ] split Learn Clojure with Shapes in twain: one version continues mostly as-is for learners working through it on their own (such as those coming to the site remotely), and a separate fork intended to cover similar curriculum with the assumption of a Clojure-knowledgeable coach present (such as it is used for ClojureBridge Berlin)
  - [ ] incorporate what we learned using maria.cloud at ClojureBridge Berlin 2017
-    - [ ] maybe reconsider the puppy emoji? one learner expected that to be the result of evaluating "puppy"
+    - [x] ~~maybe reconsider the puppy emoji? one learner expected that to be the result of evaluating "puppy"~~
     - [ ] look for a way for Firefox not to mark 90% of words as misspelled
-    - [ ] replace diagrams for `fn` and `if` with images or gifs; they are great but just didn't work
+    - [x] ~~replace diagrams for `fn` and `if` with images or gifs; they are great but just didn't work~~
     - [ ] look for a way for our emojis not to look like black-and-white garbage on Windows
     - [x] ~~fix skipping-around in cells-based confetti example in Gallery~~
     - [x] ~~nix "parameter" in `rectangle` docstring~~
-    - [ ] provide cheatsheet for drawing fns 
+    - [ ] provide cheatsheet/inventory for drawing fns 
     - [x] ~~mention `square` in `rectangle` docstring~~
-    - [ ] revise "pyramid" section; it caused widespread confusion
-    - [ ] revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"
+    - [x] ~~revise "pyramid" section; it caused widespread confusion~~
+    - [x] ~~revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"~~
     - [x] ~~fix `scale` docs; they say it rotates the shape?!~~
     - [ ] **IMPORTANT** implement and introduce an animation template akin to Quil sketches, so that learners can immediately make use of something akin to `frame-count`. Include an example using sine curves.
     - [ ] Structure editing is non-obvious, we need to tell them about balanced parentheses and they naturally need slurp very early. Explain highlights and scope for evaluation, and what the parens are doing in terms of containment of sub-expressions.
-    - [ ] Not clear which part of (circle 50) is the “arguments”, maybe a diagram naming the parts of an expression they will evaluate?
+    - [x] ~~Not clear which part of (circle 50) is the “arguments”, maybe a diagram naming the parts of an expression they will evaluate?~~
     - [x] ~~We need to explain `doc` better, and repeat it more. They learn so many things that by the time they need to use `doc` they’ve forgotten seeing it earlier.~~
     - [ ] Maybe need to define code block vs text (“prose”) block? Two learners still didn’t know what those terms meant after doing half the intro.
     - [ ] Editor QuickStart seems to help. An editor game might be helpful? Also, maybe an evaluation game? (both would be freestanding).
@@ -97,9 +97,9 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [x] ~~“The function explanation feels very theoretical, maybe an example after each paragraph?”~~
     - [ ] Remove all need for scrolling. One student copied all the examples to a sticky (electronic) so she wouldn’t have to scroll back.
     - [ ] Diagram for x/y coordinate system so they understand how position works.
-    - [ ] More explicit about docstring section.
+    - [x] More explicit about docstring section.
     - [x] ~~rumor mill says the jump to `map` was a bit sudden (perhaps just inherently challenging)~~
-    - [ ] consider introducing functions before `map`
+    - [x] consider introducing functions before `map`
 
 
 ## Differences from Orthodox Clojure ##
