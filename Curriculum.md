@@ -71,8 +71,8 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
 
 
 ## Curriculum Roadmap
- - [ ] introduce keyboard-based expand/contract selection in intro
- - [ ] introduce slurp/un-slurp in the intro
+ - [x] ~~introduce keyboard-based expand/contract selection in intro~~
+ - [x] ~~introduce slurp/un-slurp in the intro~~
  - [ ] polish writing in existing follow-up modules, especially Data Flow
  - [ ] split Learn Clojure with Shapes in twain: one version continues mostly as-is for learners working through it on their own (such as those coming to the site remotely), and a separate fork intended to cover similar curriculum with the assumption of a Clojure-knowledgeable coach present (such as it is used for ClojureBridge Berlin)
  - [ ] incorporate what we learned using maria.cloud at ClojureBridge Berlin 2017
@@ -96,7 +96,7 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] “What’s the difference between which-key and the command palette?” <- maybe need to make this a little more clear, another good opportunity for a gif.
     - [x] ~~“The function explanation feels very theoretical, maybe an example after each paragraph?”~~
     - [ ] Remove all need for scrolling. One student copied all the examples to a sticky (electronic) so she wouldn’t have to scroll back.
-    - [ ] Diagram for x/y coordinate system so they understand how position works.
+    - [x] ~~Diagram for x/y coordinate system so they understand how position works.~~ (rejected for time/concision reasons; this goes in a further drawing module or can be explained by coaches)
     - [x] ~~More explicit about docstring section.~~
     - [x] ~~rumor mill says the jump to `map` was a bit sudden (perhaps just inherently challenging)~~
     - [x] ~~consider introducing functions before `map`~~
