@@ -82,7 +82,8 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [ ] look for a way for our emojis not to look like black-and-white garbage on Windows -- try wrapping with "Segoe UI Emoji" font per https://www.tjvantoll.com/2016/06/15/emoji-on-windows/
     - [x] ~~fix skipping-around in cells-based confetti example in Gallery~~
     - [x] ~~nix "parameter" in `rectangle` docstring~~
-    - [ ] provide cheatsheet/inventory for drawing fns 
+    - [x] ~~provide cheatsheet/inventory for drawing fns~~ n/a as originally conceived; we will advise coaches to do this, the UI complexity is way out of proportion for the benefit it provides. tracking new concept in next line.
+    - [ ] provide API docs over shapes library (and perhaps friendly libs as well?) -- need to brainstorm format that will take
     - [x] ~~mention `square` in `rectangle` docstring~~
     - [x] ~~revise "pyramid" section; it caused widespread confusion~~
     - [x] ~~revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"~~
