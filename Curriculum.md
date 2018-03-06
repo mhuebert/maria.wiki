@@ -88,7 +88,7 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
     - [x] ~~revise "pyramid" section; it caused widespread confusion~~
     - [x] ~~revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"~~
     - [x] ~~fix `scale` docs; they say it rotates the shape?!~~
-    - [ ] **IMPORTANT** implement and introduce an animation template akin to Quil sketches, so that learners can immediately make use of something akin to `frame-count`. Include an example using sine curves.
+    - [x] ~~**IMPORTANT** implement and introduce an animation template akin to Quil sketches, so that learners can immediately make use of something akin to `frame-count`. Include an example using sine curves.~~
     - [ ] ~~Structure editing is non-obvious, we need to tell them about balanced parentheses and they naturally need slurp very early. Explain highlights and scope for evaluation, and what the parens are doing in terms of containment of sub-expressions.~~ now handled (mostly) in editor quickstart - we should circle back on this after more testing
     - [x] ~~Not clear which part of (circle 50) is the “arguments”, maybe a diagram naming the parts of an expression they will evaluate?~~
     - [x] ~~We need to explain `doc` better, and repeat it more. They learn so many things that by the time they need to use `doc` they’ve forgotten seeing it earlier.~~
