@@ -1,12 +1,10 @@
-# Curriculum and Pedagogy for *Maria* #
-
 >*Needless help is an actual hindrance to the development of natural forces.* –Maria Montessori
 
-## Curriculum overview ##
+## Overview ##
 
  1. First we briefly introduce programming and the coding environment in [Learn Clojure with Shapes](https://maria.cloud/intro). This introduction is essentially a blatant loving rewrite of [Quick: An Introduction to Racket with Pictures](http://docs.racket-lang.org/quick/). The goal is to walk the learner through the basics of working in Maria using an *absolute minimum* of syntax and programming concepts.
 
-    We would like this introduction to be short. Our hope is that with coaching, someone familiar with computers but who has never programmed (or used a command shell, or learned advanced maths, etc.) could be expected to complete this introduction in an hour.
+    We would like this introduction to be short. Our hope is that with coaching, someone familiar with computers but who has never programmed (or used a command shell, or learned advanced maths, etc.) could be expected to complete this introduction in an hour. (Do not take that as an estimate to expect--it has not been thoroughly tested.)
 
     The introduction uses shapes to introduce the learner to a bare-bones list of programming concepts, which for us means:
      - evaluating expressions and functions, including evaluating different parts of compound and nested expressions
@@ -15,7 +13,7 @@
      - writing our own functions (so, `fn`)
      - naming our creations with `let`, `def`, and `defn`
      - that's it, really; all the rest should come separately
- 2. Second, present the learner with a choice of "modules" according to their interests. This includes [Welcome to Cells](https://maria.cloud/cells), [Shannon's Entropy](https://maria.cloud/shannons-entropy), and other topics still being written. "Rules" for these follow-up modules are few, but in general they should focus on a problem to solve, an idea or dataset to explore, or a cool thing to build, **not** a language feature or function. That said, our goal with these "hook" tasks as follow-ups to Learn Clojure with Shapes is to lead naturally to basic programming tasks like working with data structures. Curriculum goals at this stage should follow naturally from the task and be implicit (that is, hidden from the user), but it would be reasonable to introduce things like `first`, `rest`, `nth`, `rand-nth`, sets, maps, threading, and so on. In some instances it would be appropriate to explore namespaces, for instance, when the need arises to use `clojure.string`. In other instances one might make the decision to hide namespacing, and `refer` those functions under the hood.
+ 2. Second, present the learner with a choice of "modules" according to their interests. This includes [Welcome to Cells](https://maria.cloud/cells), [Shannon's Entropy](https://maria.cloud/shannons-entropy), and other topics still being written. "Rules" for these follow-up modules are few, but in general they should focus on a problem to solve, an idea or dataset to explore, or a cool thing to build, usually not a language feature or specific function. That said, our goal with these "hook" tasks as follow-ups to Learn Clojure with Shapes is to lead naturally to basic programming tasks like working with data structures. Curriculum goals at this stage should follow naturally from the task and be implicit (that is, hidden from the user), but it would be reasonable to introduce things like `first`, `rest`, `nth`, `rand-nth`, sets, maps, threading, and so on. In some instances it would be appropriate to explore namespaces, for instance, when the need arises to use `clojure.string`. In other instances one might make the decision to hide namespacing, and `refer` those functions under the hood.
 
     Possibilities for these follow-up modules include:
     - drawing/playing with shapes, using Quil or native Maria shapes
@@ -28,7 +26,7 @@
     - REPL as an external brain pack for thinking during research (maybe dive into e.g. [lead-crime hypothesis](https://hapgood.us/2017/02/18/the-lead-hypothesis-and-a-gripe-about-mobile/))
     - installing an environment for more standard project work, e.g. JVM/leiningen/editor of choice/git akin to the [ClojureBridge installfest](https://github.com/clojurebridge-berlin/curriculum/blob/gh-pages/outline/setup.md) followed by [an initially trivial first project](https://github.com/ClojureBridge/global-growth/blob/master/curriculum/first-program.md) touching on dependencies
     - **your idea goes here - please contribute!**
- 3. Finally, and in a non-linear relationship to the two preceding items, provide examples for learners to see what is possible and to copy and modify. The motivating idea here is that we teach in two ways: by explicit communication of concepts and by example. This is the purpose of the [Gallery](https://www.maria.cloud/gallery?eval=true): instead of explicitly teaching, just show them possibilities that they don't necessarily understand, it's also important to *not* explicitly teach. Teaching is where topics are introduced piecemeal, with minimal but complete explanations and walkthroughs of progressively complex examples. The gallery is for exploration that includes none of those things. We believe oscillating between these two poles of teaching approach is vital.
+ 3. Finally, and in a non-linear relationship to the two preceding items, provide examples for learners to see what is possible and to copy and modify. The motivating idea here is that we teach in two ways: by explicit communication of concepts and by example. This is the purpose of the [Gallery](https://www.maria.cloud/gallery?eval=true): instead of explicitly teaching, just show them possibilities that they don't necessarily understand. Teaching is where topics are introduced piecemeal, with minimal but complete explanations and walkthroughs of progressively complex examples. The gallery is for exploration that includes none of those things. We believe oscillating between these two poles of teaching approach is vital.
 
 
 ## Primary inspiration ##
@@ -71,45 +69,22 @@ Our audience includes true beginners, meaning folks who haven't worked in other 
 
 
 ## Curriculum Roadmap
- - [x] ~~introduce keyboard-based expand/contract selection in intro~~
- - [x] ~~introduce slurp/un-slurp in the intro~~
  - [ ] polish writing in existing follow-up modules, especially Data Flow
- - [ ] split Learn Clojure with Shapes in twain: one version continues mostly as-is for learners working through it on their own (such as those coming to the site remotely), and a separate fork intended to cover similar curriculum with the assumption of a Clojure-knowledgeable coach present (such as it is used for ClojureBridge Berlin)
  - [ ] incorporate what we learned using maria.cloud at ClojureBridge Berlin 2017
-    - [x] ~~maybe reconsider the puppy emoji? one learner expected that to be the result of evaluating "puppy"~~
     - [ ] look for a way for Firefox not to mark 90% of words as misspelled
-    - [x] ~~replace diagrams for `fn` and `if` with images or gifs; they are great but just didn't work~~
     - [ ] look for a way for our emojis not to look like black-and-white garbage on Windows -- try wrapping with "Segoe UI Emoji" font per https://www.tjvantoll.com/2016/06/15/emoji-on-windows/
-    - [x] ~~fix skipping-around in cells-based confetti example in Gallery~~
-    - [x] ~~nix "parameter" in `rectangle` docstring~~
-    - [x] ~~provide cheatsheet/inventory for drawing fns~~ n/a as originally conceived; we will advise coaches to do this, the UI complexity is way out of proportion for the benefit it provides. tracking new concept in next line.
     - [ ] provide API docs over shapes library (and perhaps friendly libs as well?) -- need to brainstorm format that will take
-    - [x] ~~mention `square` in `rectangle` docstring~~
-    - [x] ~~revise "pyramid" section; it caused widespread confusion~~
-    - [x] ~~revise `rand-nth` section; it's an unclear transition and poorly written; confusion arose from "use all the techniques"~~
-    - [x] ~~fix `scale` docs; they say it rotates the shape?!~~
-    - [x] ~~**IMPORTANT** implement and introduce an animation template akin to Quil sketches, so that learners can immediately make use of something akin to `frame-count`. Include an example using sine curves.~~
     - [ ] ~~Structure editing is non-obvious, we need to tell them about balanced parentheses and they naturally need slurp very early. Explain highlights and scope for evaluation, and what the parens are doing in terms of containment of sub-expressions.~~ now handled (mostly) in editor quickstart - we should circle back on this after more testing
-    - [x] ~~Not clear which part of (circle 50) is the “arguments”, maybe a diagram naming the parts of an expression they will evaluate?~~
-    - [x] ~~We need to explain `doc` better, and repeat it more. They learn so many things that by the time they need to use `doc` they’ve forgotten seeing it earlier.~~
-    - [x] ~~Maybe need to define code block vs text (“prose”) block? Two learners still didn’t know what those terms meant after doing half the intro.~~
-    - [ ] Editor QuickStart seems to help. An editor game might be helpful? Also, maybe an evaluation game? (both would be freestanding).
     - [ ] “What’s the difference between which-key and the command palette?” <- maybe need to make this a little more clear, another good opportunity for a gif.
-    - [x] ~~“The function explanation feels very theoretical, maybe an example after each paragraph?”~~
     - [ ] Remove all need for scrolling. One student copied all the examples to a sticky (electronic) so she wouldn’t have to scroll back.
-    - [x] ~~Diagram for x/y coordinate system so they understand how position works.~~ (rejected for time/concision reasons; this goes in a further drawing module or can be explained by coaches)
-    - [x] ~~More explicit about docstring section.~~
-    - [x] ~~rumor mill says the jump to `map` was a bit sudden (perhaps just inherently challenging)~~
-    - [x] ~~consider introducing functions before `map`~~
+    - [ ] Diagram for x/y coordinate system so they understand how position works.
 
 
 ## Differences from Orthodox Clojure ##
 
-Some of these are only plans for the future.
-
- - side-by-side interface (normally Clojurists use a REPL or in-buffer evaluation, e.g. with CIDER)
+ - side-by-side interface (normally Clojurists use a REPL or editor-integrated in-buffer evaluation, e.g. CIDER)
+ - Markdown-based literate-programming, but using comments so source files can be plain Clojure gists
  - nice error messages
- - the `what-is` function is specific to this environment
- - all drawings and shape manipulation (`circle`, `line-up`, `colorize`) are specific to this environment
+ - convenience functions for the beginner, such as `what-is`
+ - picture language provided
  - we say "Clojure" which many people hear as "Clojure on the JVM" whereas we are using "Clojure in JavaScript" a.k.a. ClojureScript--but it's all just Clojure on different hosts
- - comments, sections, and headings may stray from plain Clojure to enhanced syntax for a Markdown-based literate-programming approach
