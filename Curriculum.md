@@ -1,8 +1,11 @@
 >*Needless help is an actual hindrance to the development of natural forces.* –Maria Montessori
 
+The Maria introduction to programming through Clojure intentionally avoids getting into the benefits of Lisp syntax, language features like immutability or laziness, hosting and tooling concerns, and the full span of basic data types. It is therefore a consciously incomplete introduction. While all of those topics are valuable material, they are secondary for the programming beginner. Instead, since Clojure programmers typically spend the majority of their time working with expressions, names, and functions in an editor-integrated REPL, we offer with Maria a playground where the beginner is introduced to that workflow. Familiarization with the many technical terms and concepts our community uses is left as a future task to be accomplished gradually, as the need for specific topics arises.
+
+
 ## Overview ##
 
- 1. First we briefly introduce programming and the coding environment in [Learn Clojure with Shapes](https://maria.cloud/intro). This introduction is essentially a blatant loving rewrite of [Quick: An Introduction to Racket with Pictures](http://docs.racket-lang.org/quick/). The goal is to walk the learner through the basics of working in Maria using an *absolute minimum* of syntax and programming concepts.
+ 1. First we briefly introduce programming and the coding environment in [Learn Clojure with Shapes](https://maria.cloud/intro). This introduction is essentially a blatant loving rewrite of [Quick: An Introduction to Racket with Pictures](http://docs.racket-lang.org/quick/). The goal is to walk the learner through the basics of working in Maria using an *absolute minimum* of syntax, technical jargon, and programming concepts.
 
     We would like this introduction to be short. Our hope is that with coaching, someone familiar with computers but who has never programmed (or used a command shell, or learned advanced maths, etc.) could be expected to complete this introduction in an hour. (Do not take that as an estimate to expect--it has not been thoroughly tested.)
 
