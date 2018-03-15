@@ -2,7 +2,7 @@
 
 The Maria introduction to programming through Clojure intentionally avoids getting into the benefits of Lisp syntax, language features like immutability or laziness, hosting and tooling concerns, and the full span of basic data types. It is therefore a consciously incomplete introduction. While all of those topics are valuable material, they are secondary for the programming beginner. Instead, since Clojure programmers typically spend the majority of their time working with expressions, names, and functions in an editor-integrated REPL, we offer with Maria a playground where the beginner is introduced to that workflow. Familiarization with the many technical terms and concepts our community uses is left as a future task to be accomplished gradually, as the need for specific topics arises.
 
-We support both beginners and experienced developers by providing [Hiccup](https://github.com/weavejester/hiccup/wiki/Syntax)-syntaxed interfaces, a picture language, a simple reactive data flow mechanism, and humane REPL ergonomics. These pave the way for quite complex and powerful interactive explorations.
+We support both beginners and experienced developers by providing [Hiccup](https://github.com/weavejester/hiccup/wiki/Syntax)-syntaxed interfaces, a [picture language](https://www.maria.cloud/gallery?eval=true), a simple [reactive data flow mechanism](https://www.maria.cloud/cells), and humane REPL ergonomics. These pave the way for quite complex and powerful interactive explorations.
 
 
 ## Overview ##
