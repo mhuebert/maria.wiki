@@ -7,6 +7,22 @@ Those interested in how Maria wraps errors should read *src/maria/messages.cljs*
 
 When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
 
+### wrong position for docstring
+If the developer accidentally puts the docstring after the arglist, it gets treated as any other expression that's part of the function body, and the attempted docstring is instead dropped on the floor. That's a bummer! Maybe we should warn folks when they put a string between the arglist and the expressions.
+
+E.g. this has no docstring, despite the obvious intent
+```clojure
+(defn add [a b] "A function that adds a with b." (+ a b))
+```
+because it needs to go before the arglist:
+```clojure
+(defn add "A function that adds a with b." [a b] (+ a b))
+```
+
+Expected forms: 
+ - `(defn name doc-string? attr-map? [params*] prepost-map? body)`
+ - `(defn name doc-string? attr-map? ([params*] prepost-map? body) + attr-map?)`
+
 ### `(_ layer)`
     (_ layer)
 
