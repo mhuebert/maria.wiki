@@ -7,6 +7,9 @@ Those interested in how Maria wraps errors should read *src/maria/messages.cljs*
 
 When it comes to the fight against opaque error messages, we are stronger together. 💪🏾 Please feel free to add to this list! 
 
+### misspellings
+we could catch things like `(defun subtract [a b] (- a b))` and say, "Hey friend, maybe you meant `defn`?" and then everybody gets to define functions to their heart's content
+
 ### `([1 2 3])` -> "invalid is too many arguments"
 this is not the right message for this scenario
 
