@@ -11,6 +11,7 @@ When it comes to the fight against opaque error messages, we are stronger togeth
 Consider `(let [a/b 1] a/b)` ([gist](https://www.maria.cloud/local/ac1da648-0801-4862-bda6-1bbef12d782a)). The response is:
 
 >Invalid local name: a/b at line 1 
+
 >Compile error: we were unable to turn this code into JavaScript. 😰
 
 ...and then a huge dump describing the compilation error. Perhaps the compilation error should by default be hidden, and expand only on click?
