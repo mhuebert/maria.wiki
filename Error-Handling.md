@@ -140,3 +140,6 @@ We misreport the cause of this. See https://github.com/yogthos/clojure-error-mes
 ```clojure
 (nth '(1 2 3) 20)
 ```
+
+### "shapes.core.circle.call(...).call is not a function"
+`((circle 20))` reported by Jakub Holy in #206
