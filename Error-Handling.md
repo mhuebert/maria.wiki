@@ -14,7 +14,7 @@ Consider `(let [a/b 1] a/b)` ([gist](https://www.maria.cloud/local/ac1da648-0801
 
 >Compile error: we were unable to turn this code into JavaScript. 😰
 
-...and then a huge dump describing the compilation error. Perhaps the compilation error should by default be hidden, and expand only on click?
+~~...and then a huge dump describing the compilation error. Perhaps the compilation error should by default be hidden, and expand only on click?~~ Ideally we would surface a friendly rephrasing of "Invalid local name" (which is now hidden)
 
 ### misspellings
 we could catch things like `(defun subtract [a b] (- a b))` and say, "Hey friend, maybe you meant `defn`?" and then everybody gets to define functions to their heart's content
